@@ -381,36 +381,37 @@ p,blockquote,li,span,a,label{overflow-wrap:normal;word-break:normal}
 
 <!-- PRICES -->
 <style>
-.np{background:#0B0B0C;color:#fff;padding:clamp(48px,7vw,84px) clamp(16px,3vw,30px)}
+.np{background:#F3F3F1;color:#0B0B0C;padding:clamp(48px,7vw,84px) clamp(16px,3vw,30px) !important}
 .np-w{max-width:1240px;margin:0 auto}
-.np-k{font-size:12px;font-weight:800;letter-spacing:.18em;color:#FF8A3D;display:flex;align-items:center;gap:10px}
+.np-k{font-size:12px;font-weight:800;letter-spacing:.18em;color:#B85A12;display:flex;align-items:center;gap:10px}
 .np-k i{width:9px;height:9px;border-radius:50%;background:#3FBF6A;box-shadow:0 0 0 0 rgba(63,191,106,.6);animation:npp 2s infinite}
 @keyframes npp{70%{box-shadow:0 0 0 10px rgba(63,191,106,0)}100%{box-shadow:0 0 0 0 rgba(63,191,106,0)}}
-.np h2{font-family:'Commissioner',sans-serif;font-weight:800;font-size:clamp(30px,4.4vw,50px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 14px}.np h2 span{color:#FF8A3D}
-.np-p{font-size:17px;line-height:1.6;color:#B9B9BE;max-width:760px;margin:0}
-.np-asof{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#16161A;border:1px solid #2A2A2F;border-radius:999px;padding:8px 16px;font-size:14px;color:#B9B9BE}.np-asof b{color:#fff}
-.np-t{margin-top:26px;border:1px solid #2A2A2F;border-radius:22px;overflow:hidden}
-.np-r{display:grid;grid-template-columns:minmax(0,2.4fr) 1fr 1fr 1fr;align-items:center;gap:12px;padding:16px 22px;border-top:1px solid #1F1F23}
-.np-r:first-child{border-top:0;background:#16161A;font-size:12px;font-weight:800;letter-spacing:.08em;color:#8A8A90;text-transform:uppercase}
+.np h2{color:#0B0B0C !important;font-family:'Commissioner',sans-serif;font-weight:800;font-size:clamp(30px,4.4vw,50px);line-height:1.06;letter-spacing:-.02em;margin:14px 0 14px}.np h2 span{color:#E8711F}
+.np-p{font-size:17px;line-height:1.6;color:#55555A;max-width:760px;margin:0}
+.np-asof{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#FFFFFF;border:1px solid #E2E2DF;border-radius:999px;padding:8px 16px;font-size:14px;color:#55555A}.np-asof b{color:#0B0B0C}
+.np-t{margin-top:26px;border:1px solid #E2E2DF;border-radius:22px;overflow:hidden;background:#FFFFFF;box-shadow:0 18px 40px rgba(11,11,12,.06)}
+.np-r{display:grid;grid-template-columns:minmax(0,2.4fr) 1fr 1fr 1fr;align-items:center;gap:12px;padding:16px 22px;border-top:1px solid #EEEEEA}
+.np-r:first-child{border-top:0;background:#FAFAF8;font-size:12px;font-weight:800;letter-spacing:.08em;color:#7A7A80;text-transform:uppercase}
 .np-r>*:not(:first-child){text-align:right}
-.np-n b{display:block;font-family:'Commissioner',sans-serif;font-size:16.5px;font-weight:700}.np-n span{display:block;font-size:12.5px;color:#7A7A80;margin-top:3px}
+.np-n b{display:block;font-family:'Commissioner',sans-serif;font-size:16.5px;font-weight:700}.np-n span{display:block;font-size:12.5px;color:#8A8A90;margin-top:3px}
 .np-v{font-family:'Commissioner',sans-serif;font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
-.np-c{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}.np-c.u{color:#3FBF6A}.np-c.d{color:#FF6B5E}.np-c.z{color:#B9B9BE}
-.np-c em{font-style:normal;display:inline-block;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.05)}
-.np-src{margin-top:16px;font-size:13px;color:#7A7A80;line-height:1.5}
-@media(max-width:760px){.np-r{grid-template-columns:minmax(0,1fr) auto;row-gap:6px;padding:14px 16px}.np-r:first-child{display:none}
-.np-n{grid-column:1/-1}.np-v{text-align:left!important}.np-c.d1{display:none}.np-c.ytd{text-align:right}}
+.np-c{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}.np-c.u{color:#1F8A4C}.np-c.d{color:#D23B2E}.np-c.z{color:#7A7A80}
+.np-c em{font-style:normal;display:inline-block;padding:5px 10px;border-radius:999px;background:rgba(11,11,12,.04)}.np-c.u em{background:#E8F6EE}.np-c.d em{background:#FCEBE9}
+.np-src{margin-top:16px;font-size:13px;color:#8A8A90;line-height:1.5}
+@media(max-width:760px){.np-r{grid-template-columns:minmax(0,1fr) auto auto;column-gap:8px;row-gap:8px;padding:14px 16px}.np-r:first-child{display:none}
+.np-n{grid-column:1/-1}.np-v{text-align:left!important;font-size:18px}.np-c{font-size:13.5px}.np-c em{padding:4px 8px}
+.np-c::before{content:attr(data-l);display:block;font-size:10px;font-weight:700;letter-spacing:.06em;color:#8A8A90;text-transform:uppercase;margin-bottom:3px;text-align:right}}
 </style><section class="np" id="prices"><div class="np-w">
 <div class="np-k"><i></i>DAILY PRICE BULLETIN</div><h2>Fund prices, <span>every day.</span></h2><p class="np-p">The official unit prices of the 9 Internal Mutual Funds of NN Accelerator+ and NN Single Flex. Updated automatically every business day.</p>
 <div class="np-asof">Prices as of <b id="np-date">—</b></div>
 <div class="np-t" id="np-t"><div class="np-r"><span>Fund</span><span>Unit price</span><span>Daily change</span><span>Since 31/12</span></div></div>
 <p class="np-src">Source: NN Hellas, Unit Linked Daily Price Bulletin. Returns are calculated on net prices. Past performance does not guarantee future results.</p></div></section>
-<script>(function(){var L='en-GB',A='Assets',base=location.pathname.indexOf('/en/')===0?'../../':'../';
+<script>(function(){var L='en-GB',A='Assets',C1='Today',C2='Since 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
 fetch(base+'assets/data/nn-prices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var dt=new Date(d.date+'T00:00:00');document.getElementById('np-date').textContent=dt.toLocaleDateString(L,{day:'numeric',month:'long',year:'numeric'});
 var t=document.getElementById('np-t');d.funds.forEach(function(f){
 var nm=f.name.replace('NN Hellas ','').replace(' Multifund Strategy','');var pas=/Passive/.test(nm);nm=nm.replace(' – Passive','');
-function ch(v,c){var k=v>0?'u':v<0?'d':'z';return '<span class="np-c '+c+' '+k+'"><em>'+(v>0?'▲ +':v<0?'▼ ':'')+v.toLocaleString(L,{minimumFractionDigits:2,maximumFractionDigits:2})+'%</em></span>'}
+function ch(v,c){var k=v>0?'u':v<0?'d':'z';return '<span class="np-c '+c+' '+k+'" data-l="'+(c==='d1'?C1:C2)+'"><em>'+(v>0?'▲ +':v<0?'▼ ':'')+v.toLocaleString(L,{minimumFractionDigits:2,maximumFractionDigits:2})+'%</em></span>'}
 var r=document.createElement('div');r.className='np-r';
 r.innerHTML='<div class="np-n"><b>'+nm+(pas?' · Passive':'')+'</b><span>'+A+' €'+(f.aum/1e6).toLocaleString(L,{maximumFractionDigits:1})+''+(L==='el-GR'?' εκ.':'m')+'</span></div><span class="np-v">€'+f.nav.toLocaleString(L,{minimumFractionDigits:4})+'</span>'+ch(f.d1,'d1')+ch(f.ytd,'ytd');
 t.appendChild(r)})}).catch(function(){document.getElementById('prices').style.display='none'})})();</script>
