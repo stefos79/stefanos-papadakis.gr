@@ -404,9 +404,9 @@ p,blockquote,li,span,a,label{overflow-wrap:normal;word-break:normal}
 </style><section class="np" id="prices"><div class="np-w">
 <div class="np-k"><i></i>ΗΜΕΡΗΣΙΟ ΔΕΛΤΙΟ ΤΙΜΩΝ</div><h2>Οι τιμές των κεφαλαίων, <span>κάθε μέρα.</span></h2><p class="np-p">Οι επίσημες τιμές μεριδίου των 9 Εσωτερικών Μεταβλητών Κεφαλαίων του NN Accelerator+ και του NN Single Flex. Ενημερώνονται αυτόματα κάθε εργάσιμη μέρα.</p>
 <div class="np-asof">Τιμές της <b id="np-date">—</b></div>
-<div class="np-t" id="np-t"><div class="np-r"><span>Κεφάλαιο</span><span>Τιμή μεριδίου</span><span>Ημερήσια μεταβολή</span><span>Από 31/12</span></div></div>
+<div class="np-t" id="np-t"><div class="np-r"><span>ΚΕΦΑΛΑΙΟ</span><span>ΤΙΜΗ ΜΕΡΙΔΙΟΥ</span><span>ΗΜΕΡΗΣΙΑ ΜΕΤΑΒΟΛΗ</span><span>ΑΠΟ 31/12</span></div></div>
 <p class="np-src">Πηγή: NN Hellas, Unit Linked Ημερήσιο Δελτίο Τιμών. Οι αποδόσεις υπολογίζονται επί των καθαρών τιμών. Οι προηγούμενες αποδόσεις δεν εγγυώνται μελλοντικές.</p></div></section>
-<script>(function(){var L='el-GR',A='Ενεργητικό',C1='Ημερήσια μεταβολή',C2='Από 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
+<script>(function(){var L='el-GR',A='Ενεργητικό',C1='ΗΜΕΡΗΣΙΑ ΜΕΤΑΒΟΛΗ',C2='ΑΠΟ 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
 fetch(base+'assets/data/nn-prices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var dt=new Date(d.date+'T00:00:00');document.getElementById('np-date').textContent=dt.toLocaleDateString(L,{day:'numeric',month:'long',year:'numeric'});
 var t=document.getElementById('np-t');d.funds.forEach(function(f){
@@ -427,22 +427,23 @@ t.appendChild(r)})}).catch(function(){document.getElementById('prices').style.di
 .nm-t{position:relative}
 .nm-ov{position:absolute;left:0;top:0;width:42%;height:100%;z-index:2}
 .nm-ov b{position:absolute;left:0;right:0;height:36px;cursor:help;display:block}
+.nm-ov b i{position:absolute;left:9px;top:8px;width:20px;height:20px;border-radius:50%;background:#fff center/18px 18px no-repeat;box-shadow:0 0 0 2px #fff}
 .nm-ov b:hover,.nm-ov b.on{background:rgba(232,113,31,.07)}
 .nm-tip{position:absolute;left:16px;max-width:420px;background:#0B0B0C;color:#F3F3F1;font-size:14px;line-height:1.5;padding:12px 15px;border-radius:12px;box-shadow:0 12px 30px rgba(11,11,12,.25);z-index:3;pointer-events:none;opacity:0;transition:opacity .15s}
 .nm-tip.on{opacity:1}.nm-tip strong{display:block;color:#FF8A3D;font-size:13px;margin-bottom:3px}
 .nm-hint{margin-top:10px;font-size:14px;color:#8A8A90}
 .nm-src{margin-top:16px;font-size:13px;color:#8A8A90;line-height:1.5}
-@media(max-width:760px){.nm-t{height:560px;border-radius:16px}}
+@media(max-width:760px){.nm-t{height:490px;border-radius:16px}.nm-ov{width:58%}}
 </style><section class="nm" id="markets"><div class="nm-w">
 <div class="nm-k">ΑΓΟΡΕΣ</div><h2>Οι αγορές, <span>με μια ματιά.</span></h2><p class="nm-p">Χρηματιστήριο Αθηνών και οι μεγάλοι διεθνείς δείκτες. Οι τιμές ανανεώνονται αυτόματα κατά τη διάρκεια της συνεδρίασης.</p><p class="nm-hint">ⓘ Πέρασε τον δείκτη του ποντικιού (ή πάτησε) πάνω σε έναν δείκτη για να δεις τι είναι.</p>
 <div class="nm-t"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
-{"width": "100%", "height": "100%", "colorTheme": "light", "isTransparent": false, "showSymbolLogo": true, "locale": "el", "symbolsGroups": [{"name": "Χρηματιστήριο Αθηνών", "symbols": [{"name": "ATHEX:GD", "displayName": "Γενικός Δείκτης"}, {"name": "ATHEX:FTSE", "displayName": "FTSE 25 (Large Cap)"}, {"name": "ATHEX:FTSEM", "displayName": "FTSE Mid Cap"}]}, {"name": "Διεθνείς δείκτες", "symbols": [{"name": "FOREXCOM:DJI", "displayName": "Dow Jones"}, {"name": "FOREXCOM:SPXUSD", "displayName": "S&P 500"}, {"name": "FOREXCOM:NSXUSD", "displayName": "NASDAQ 100"}, {"name": "FOREXCOM:UKXGBP", "displayName": "FTSE 100"}, {"name": "INDEX:CAC40", "displayName": "CAC 40"}, {"name": "INDEX:NKY", "displayName": "Nikkei 225"}]}]}
+{"width": "100%", "height": "100%", "colorTheme": "light", "isTransparent": false, "showSymbolLogo": true, "locale": "el", "symbolsGroups": [{"name": "ΧΡΗΜΑΤΙΣΤΗΡΙΟ ΑΘΗΝΩΝ", "symbols": [{"name": "ATHEX:GD", "displayName": "Γενικός Δείκτης"}, {"name": "ATHEX:FTSE", "displayName": "FTSE 25 (Large Cap)"}, {"name": "ATHEX:FTSEM", "displayName": "FTSE Mid Cap"}]}, {"name": "ΔΙΕΘΝΕΙΣ ΔΕΙΚΤΕΣ", "symbols": [{"name": "FOREXCOM:DJI", "displayName": "Dow Jones"}, {"name": "FOREXCOM:SPXUSD", "displayName": "S&P 500"}, {"name": "FOREXCOM:NSXUSD", "displayName": "NASDAQ 100"}, {"name": "FOREXCOM:UKXGBP", "displayName": "FTSE 100"}, {"name": "INDEX:CAC40", "displayName": "CAC 40"}, {"name": "INDEX:NKY", "displayName": "Nikkei 225"}]}]}
 </script></div><div class="nm-ov" id="nm-ov"></div><div class="nm-tip" id="nm-tip"></div></div>
 <p class="nm-src">Δεδομένα: TradingView. Οι τιμές του Χ.Α. και ορισμένων διεθνών δεικτών εμφανίζονται με καθυστέρηση. Ενημερωτικό περιεχόμενο, όχι επενδυτική σύσταση.</p></div></section>
 <script>(function(){var N=["Γενικός Δείκτης", "FTSE 25 (Large Cap)", "FTSE Mid Cap", "Dow Jones", "S&P 500", "NASDAQ 100", "FTSE 100", "CAC 40", "Nikkei 225"],D=["Ο βασικός δείκτης του Χρηματιστηρίου Αθηνών. Δείχνει τη συνολική πορεία των εισηγμένων ελληνικών μετοχών.", "Οι 25 μεγαλύτερες εταιρείες του Χ.Α. σε κεφαλαιοποίηση: τράπεζες, ενέργεια, τηλεπικοινωνίες, βιομηχανία.", "Οι εταιρείες μεσαίας κεφαλαιοποίησης του Χ.Α. Συνήθως περισσότερη αναπτυξιακή δυναμική, αλλά και μεγαλύτερες διακυμάνσεις.", "30 από τις μεγαλύτερες και πιο καθιερωμένες εταιρείες των ΗΠΑ. Ο παλαιότερος χρηματιστηριακός δείκτης στον κόσμο.", "Οι 500 μεγαλύτερες εισηγμένες εταιρείες των ΗΠΑ. Το βασικό «θερμόμετρο» της αμερικανικής αγοράς.", "Οι 100 μεγαλύτερες μη χρηματοπιστωτικές εταιρείες του NASDAQ, κυρίως τεχνολογίας (Apple, Microsoft, Nvidia κ.ά.).", "Οι 100 μεγαλύτερες εταιρείες του Χρηματιστηρίου του Λονδίνου. Ο βασικός δείκτης της Βρετανίας.", "Οι 40 μεγαλύτερες εταιρείες του Χρηματιστηρίου του Παρισιού. Ο βασικός δείκτης της Γαλλίας.", "225 κορυφαίες εταιρείες του Χρηματιστηρίου του Τόκιο. Ο βασικός δείκτης της Ιαπωνίας."];
-var ov=document.getElementById('nm-ov'),tip=document.getElementById('nm-tip');
-N.forEach(function(nm,i){var top=i<3?88+36*i:232+36*(i-3);var b=document.createElement('b');b.style.top=top+'px';
+var F=['gr','gr','gr','us','us','us','gb','fr','jp'];var ov=document.getElementById('nm-ov'),tip=document.getElementById('nm-tip');
+N.forEach(function(nm,i){var top=i<3?88+36*i:232+36*(i-3);var b=document.createElement('b');b.style.top=top+'px';b.innerHTML='<i style="background-image:url(/assets/img/flags/'+F[i]+'.svg)"></i>';
 function show(){[].forEach.call(ov.children,function(x){x.classList.remove('on')});b.classList.add('on');tip.innerHTML='<strong>'+nm+'</strong>'+D[i];
 if(i<6){tip.style.top=(top+40)+'px';tip.style.bottom=''}else{tip.style.top='';tip.style.bottom=(ov.offsetHeight-top+4)+'px'}tip.classList.add('on')}
 function hide(){b.classList.remove('on');tip.classList.remove('on')}
