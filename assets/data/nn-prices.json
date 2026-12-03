@@ -1,10 +1,69 @@
-{"date":"2026-12-01","source":"https://www.nnhellas.gr/unit-linked-hmerhsio-deltio-timwn","funds":[
-{"name":"NN Hellas Appreciation Multifund Strategy","nav":15.3438,"d1":0.56,"ytd":9.23,"aum":36418404.29},
-{"name":"NN Hellas Balanced Multifund Strategy","nav":13.1869,"d1":0.19,"ytd":4.41,"aum":17340058.46},
-{"name":"NN Hellas Conservative Multifund Strategy","nav":11.7782,"d1":-0.1,"ytd":1.58,"aum":4921525.03},
-{"name":"NN Hellas Global Equities Multifund Strategy","nav":15.9592,"d1":0.75,"ytd":9.61,"aum":35858112.83},
-{"name":"NN Hellas Global Equities Multifund Strategy – Passive","nav":17.2589,"d1":0.81,"ytd":14.1,"aum":147669144.22},
-{"name":"NN Hellas Greek Equities Multifund Strategy","nav":26.8924,"d1":1.38,"ytd":25.54,"aum":170995895.31},
-{"name":"NN Hellas Global Bonds Multifund Strategy","nav":10.6376,"d1":-0.39,"ytd":-1.7,"aum":2397490.44},
-{"name":"NN Hellas Global Bonds Multifund Strategy – Passive","nav":10.6423,"d1":-0.35,"ytd":0.53,"aum":5133866.37},
-{"name":"NN Hellas Money Market Multifund Strategy","nav":11.1193,"d1":0.01,"ytd":1.94,"aum":6881701.61}]}
+{
+ "date": "2026-12-02",
+ "source": "https://www.nnhellas.gr/unit-linked-hmerhsio-deltio-timwn",
+ "funds": [
+  {
+   "name": "NN Hellas Appreciation Multifund Strategy",
+   "nav": 15.408,
+   "d1": 0.42,
+   "ytd": 9.68,
+   "aum": 36628450.06
+  },
+  {
+   "name": "NN Hellas Balanced Multifund Strategy",
+   "nav": 13.2116,
+   "d1": 0.19,
+   "ytd": 4.6,
+   "aum": 17391584.87
+  },
+  {
+   "name": "NN Hellas Conservative Multifund Strategy",
+   "nav": 11.7847,
+   "d1": 0.06,
+   "ytd": 1.64,
+   "aum": 4929165.78
+  },
+  {
+   "name": "NN Hellas Global Equities Multifund Strategy",
+   "nav": 16.057,
+   "d1": 0.61,
+   "ytd": 10.28,
+   "aum": 36119815.06
+  },
+  {
+   "name": "NN Hellas Global Equities Multifund Strategy – Passive",
+   "nav": 17.3016,
+   "d1": 0.25,
+   "ytd": 14.38,
+   "aum": 148254560.21
+  },
+  {
+   "name": "NN Hellas Greek Equities Multifund Strategy",
+   "nav": 27.3324,
+   "d1": 1.64,
+   "ytd": 27.59,
+   "aum": 173986996.03
+  },
+  {
+   "name": "NN Hellas Global Bonds Multifund Strategy",
+   "nav": 10.6332,
+   "d1": -0.04,
+   "ytd": -1.74,
+   "aum": 2398308.19
+  },
+  {
+   "name": "NN Hellas Global Bonds Multifund Strategy – Passive",
+   "nav": 10.6498,
+   "d1": 0.07,
+   "ytd": 0.6,
+   "aum": 5141028.84
+  },
+  {
+   "name": "NN Hellas Money Market Multifund Strategy",
+   "nav": 11.1201,
+   "d1": 0.01,
+   "ytd": 1.94,
+   "aum": 6882071.09
+  }
+ ]
+}
