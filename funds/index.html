@@ -406,7 +406,7 @@ p,blockquote,li,span,a,label{overflow-wrap:normal;word-break:normal}
 <div class="np-asof">Τιμές της <b id="np-date">—</b></div>
 <div class="np-t" id="np-t"><div class="np-r"><span>Κεφάλαιο</span><span>Τιμή μεριδίου</span><span>Ημερήσια μεταβολή</span><span>Από 31/12</span></div></div>
 <p class="np-src">Πηγή: NN Hellas, Unit Linked Ημερήσιο Δελτίο Τιμών. Οι αποδόσεις υπολογίζονται επί των καθαρών τιμών. Οι προηγούμενες αποδόσεις δεν εγγυώνται μελλοντικές.</p></div></section>
-<script>(function(){var L='el-GR',A='Ενεργητικό',C1='Σήμερα',C2='Από 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
+<script>(function(){var L='el-GR',A='Ενεργητικό',C1='Ημερήσια μεταβολή',C2='Από 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
 fetch(base+'assets/data/nn-prices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var dt=new Date(d.date+'T00:00:00');document.getElementById('np-date').textContent=dt.toLocaleDateString(L,{day:'numeric',month:'long',year:'numeric'});
 var t=document.getElementById('np-t');d.funds.forEach(function(f){

@@ -406,7 +406,7 @@ p,blockquote,li,span,a,label{overflow-wrap:normal;word-break:normal}
 <div class="np-asof">Prices as of <b id="np-date">—</b></div>
 <div class="np-t" id="np-t"><div class="np-r"><span>Fund</span><span>Unit price</span><span>Daily change</span><span>Since 31/12</span></div></div>
 <p class="np-src">Source: NN Hellas, Unit Linked Daily Price Bulletin. Returns are calculated on net prices. Past performance does not guarantee future results.</p></div></section>
-<script>(function(){var L='en-GB',A='Assets',C1='Today',C2='Since 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
+<script>(function(){var L='en-GB',A='Assets',C1='Daily change',C2='Since 31/12',base=location.pathname.indexOf('/en/')===0?'../../':'../';
 fetch(base+'assets/data/nn-prices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
 var dt=new Date(d.date+'T00:00:00');document.getElementById('np-date').textContent=dt.toLocaleDateString(L,{day:'numeric',month:'long',year:'numeric'});
 var t=document.getElementById('np-t');d.funds.forEach(function(f){
