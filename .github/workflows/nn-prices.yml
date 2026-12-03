@@ -2,9 +2,8 @@ name: NN daily fund prices
 
 on:
   schedule:
-    - cron: '17 8 * * 1-5'    # ~10:17 Athens (winter)
-    - cron: '17 12 * * 1-5'   # ~14:17 Athens (winter)
-    - cron: '17 16 * * 1-5'   # ~18:17 Athens (winter)
+    - cron: '23 6-20 * * 1-5'   # κάθε ώρα 08:23–22:23 Αθήνα (χειμώνας), καθημερινές
+    - cron: '23 8 * * 6'        # Σάββατο πρωί, για τις τιμές της Παρασκευής
   workflow_dispatch:
 
 permissions:
