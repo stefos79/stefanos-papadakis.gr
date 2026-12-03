@@ -424,15 +424,30 @@ t.appendChild(r)})}).catch(function(){document.getElementById('prices').style.di
 .nm-p{font-size:17px;line-height:1.6;color:#55555A;max-width:760px;margin:0}
 .nm-t{margin-top:26px;border:1px solid #E2E2DF;border-radius:22px;overflow:hidden;background:#FFFFFF;box-shadow:0 18px 40px rgba(11,11,12,.06);height:480px}
 .nm-t .tradingview-widget-container,.nm-t .tradingview-widget-container__widget{height:100%;width:100%}
+.nm-t{position:relative}
+.nm-ov{position:absolute;left:0;top:0;width:42%;height:100%;z-index:2}
+.nm-ov b{position:absolute;left:0;right:0;height:36px;cursor:help;display:block}
+.nm-ov b:hover,.nm-ov b.on{background:rgba(232,113,31,.07)}
+.nm-tip{position:absolute;left:16px;max-width:420px;background:#0B0B0C;color:#F3F3F1;font-size:14px;line-height:1.5;padding:12px 15px;border-radius:12px;box-shadow:0 12px 30px rgba(11,11,12,.25);z-index:3;pointer-events:none;opacity:0;transition:opacity .15s}
+.nm-tip.on{opacity:1}.nm-tip strong{display:block;color:#FF8A3D;font-size:13px;margin-bottom:3px}
+.nm-hint{margin-top:10px;font-size:14px;color:#8A8A90}
 .nm-src{margin-top:16px;font-size:13px;color:#8A8A90;line-height:1.5}
 @media(max-width:760px){.nm-t{height:560px;border-radius:16px}}
 </style><section class="nm" id="markets"><div class="nm-w">
-<div class="nm-k">MARKETS</div><h2>Markets, <span>at a glance.</span></h2><p class="nm-p">The Athens Stock Exchange and the major global indices. Prices refresh automatically during trading hours.</p>
+<div class="nm-k">MARKETS</div><h2>Markets, <span>at a glance.</span></h2><p class="nm-p">The Athens Stock Exchange and the major global indices. Prices refresh automatically during trading hours.</p><p class="nm-hint">ⓘ Hover over (or tap) an index to see what it is.</p>
 <div class="nm-t"><div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
 {"width": "100%", "height": "100%", "colorTheme": "light", "isTransparent": false, "showSymbolLogo": true, "locale": "en", "symbolsGroups": [{"name": "Athens Stock Exchange", "symbols": [{"name": "ATHEX:GD", "displayName": "General Index"}, {"name": "ATHEX:FTSE", "displayName": "FTSE 25 (Large Cap)"}, {"name": "ATHEX:FTSEM", "displayName": "FTSE Mid Cap"}]}, {"name": "Global indices", "symbols": [{"name": "FOREXCOM:DJI", "displayName": "Dow Jones"}, {"name": "FOREXCOM:SPXUSD", "displayName": "S&P 500"}, {"name": "FOREXCOM:NSXUSD", "displayName": "NASDAQ 100"}, {"name": "FOREXCOM:UKXGBP", "displayName": "FTSE 100"}, {"name": "INDEX:CAC40", "displayName": "CAC 40"}, {"name": "INDEX:NKY", "displayName": "Nikkei 225"}]}]}
-</script></div></div>
+</script></div><div class="nm-ov" id="nm-ov"></div><div class="nm-tip" id="nm-tip"></div></div>
 <p class="nm-src">Data: TradingView. Athens and some global index prices are delayed. For information only, not investment advice.</p></div></section>
+<script>(function(){var N=["General Index", "FTSE 25 (Large Cap)", "FTSE Mid Cap", "Dow Jones", "S&P 500", "NASDAQ 100", "FTSE 100", "CAC 40", "Nikkei 225"],D=["The benchmark index of the Athens Stock Exchange. It tracks the overall performance of listed Greek shares.", "The 25 largest companies on the Athens Exchange by market cap: banks, energy, telecoms, industry.", "Mid-sized companies on the Athens Exchange. Usually more growth potential, but also bigger swings.", "30 of the largest, most established US companies. The oldest stock index in the world.", "The 500 largest listed US companies. The main barometer of the US market.", "The 100 largest non-financial companies on the NASDAQ, mostly tech (Apple, Microsoft, Nvidia and more).", "The 100 largest companies on the London Stock Exchange. The UK benchmark index.", "The 40 largest companies on the Paris Stock Exchange. The French benchmark index.", "225 leading companies on the Tokyo Stock Exchange. Japan's benchmark index."];
+var ov=document.getElementById('nm-ov'),tip=document.getElementById('nm-tip');
+N.forEach(function(nm,i){var top=i<3?88+36*i:232+36*(i-3);var b=document.createElement('b');b.style.top=top+'px';
+function show(){[].forEach.call(ov.children,function(x){x.classList.remove('on')});b.classList.add('on');tip.innerHTML='<strong>'+nm+'</strong>'+D[i];
+if(i<6){tip.style.top=(top+40)+'px';tip.style.bottom=''}else{tip.style.top='';tip.style.bottom=(ov.offsetHeight-top+4)+'px'}tip.classList.add('on')}
+function hide(){b.classList.remove('on');tip.classList.remove('on')}
+b.addEventListener('mouseenter',show);b.addEventListener('mouseleave',hide);
+b.addEventListener('click',function(e){e.preventDefault();b.classList.contains('on')?hide():show()});ov.appendChild(b)})})();</script>
 <!-- WHY -->
 <section id="why">
   <div class="wrap">
