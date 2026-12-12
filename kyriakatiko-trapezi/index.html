@@ -424,8 +424,8 @@ body,footer{font-family:Inter,system-ui,sans-serif}
 .ha-list div.d i{background:#FF6A00;border-color:#FF6A00;animation:haPop .35s forwards}.ha-list div.d i svg{animation:haFade .2s forwards}
 .ha-list div.o{color:#8A8A90}
 .ha-tb{position:relative;height:330px}
-.ha-cup{position:absolute;left:-4px;bottom:0;width:196px}
-.ha-steam path{stroke-dasharray:60;stroke-dashoffset:60;animation:haSteam 3.2s ease-in-out infinite}.ha-steam path:nth-child(2){animation-delay:.6s}.ha-steam path:nth-child(3){animation-delay:1.2s}
+.ha-cup{position:absolute;left:-2px;bottom:0;width:196px}
+.ha-steam path{stroke-dasharray:30;stroke-dashoffset:30;animation:haSteam 3.2s ease-in-out infinite}.ha-steam path:nth-child(2){animation-delay:.6s}.ha-steam path:nth-child(3){animation-delay:1.2s}
 .ha-bb{position:absolute;right:0;max-width:250px;padding:12px 16px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:14px;color:#E8E8EC;opacity:0;animation:haBub 9s infinite}
 .ha-bb.r{border-radius:18px 18px 6px 18px;background:rgba(255,106,0,.18);border-color:rgba(255,106,0,.5)}
 .ha-bb:nth-of-type(1){top:0;animation-delay:.3s}.ha-bb:nth-of-type(2){top:62px;right:26px;animation-delay:1.3s}.ha-bb:nth-of-type(3){top:124px;animation-delay:2.3s}
@@ -439,10 +439,10 @@ body,footer{font-family:Inter,system-ui,sans-serif}
 @keyframes haPulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
 @keyframes haRing{to{stroke-dashoffset:105.6}}@keyframes haPop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
 @keyframes haSwing{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1deg) translateY(-4px)}}
-@keyframes haSteam{0%{stroke-dashoffset:60;opacity:0}30%{opacity:.8}100%{stroke-dashoffset:-60;opacity:0}}
+@keyframes haSteam{0%{stroke-dashoffset:30;opacity:0}30%{opacity:.9}100%{stroke-dashoffset:-30;opacity:0}}
 @keyframes haBub{0%{opacity:0;transform:translateY(10px) scale(.95)}6%,80%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateY(-6px)}}
 @media(max-width:960px){.ar-hg{grid-template-columns:1fr;gap:36px}.ha{max-width:420px}}
-@media(max-width:480px){.ha{padding:20px;border-radius:24px}.ha-big{font-size:44px}.ha-tb{height:290px}.ha-cup{width:160px}.ha-7{width:96px;height:96px;border-radius:24px}.ha-7 b{font-size:56px}}
+@media(max-width:480px){.ha{padding:20px;border-radius:24px}.ha-big{font-size:44px}.ha-tb{height:290px}.ha-cup{width:150px}.ha-7{width:96px;height:96px;border-radius:24px}.ha-7 b{font-size:56px}}
 @media(prefers-reduced-motion:reduce){.ha *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.ha-ring circle.v{stroke-dashoffset:105.6!important}}
 </style><div class="ar-hg"><div class="ar-in">
 <div class="cr-k">Κυριακάτικο · Χαλαρή ανάγνωση</div>
@@ -451,12 +451,7 @@ body,footer{font-family:Inter,system-ui,sans-serif}
 <div class="ar-meta"><span>Του <b>Στέφανου Παπαδάκη</b>, Financial Planner</span><span>Χρόνος ανάγνωσης: 4′</span></div>
 </div><!--HA--><div class="ha" aria-hidden="true"><div class="ha-k">Κυριακή · 13:30 · Το τραπέζι</div><div class="ha-tb" style="margin-top:14px">
 <div class="ha-bb">«Σιγά, εμένα δεν θα μου συμβεί.»</div><div class="ha-bb r">«Από Δευτέρα, το υπόσχομαι!»</div><div class="ha-bb">«Ρώτα τον κουμπάρο.»</div>
-<svg class="ha-cup" viewBox="0 0 190 150" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ha-steam" stroke="rgba(255,255,255,.45)" stroke-width="2.4"><path d="M78 58c-8-10 8-16 0-28"/><path d="M95 58c-8-10 8-16 0-28"/><path d="M112 58c-8-10 8-16 0-28"/></g>
-<path d="M52 90c0-12 20-20 43-20s43 8 43 20" stroke="rgba(255,138,61,.6)" stroke-width="2"/>
-<g fill="rgba(255,138,61,.35)" stroke="#FF8A3D" stroke-width="2"><ellipse cx="70" cy="86" rx="11" ry="8"/><ellipse cx="92" cy="80" rx="12" ry="9"/><ellipse cx="115" cy="86" rx="11" ry="8"/><ellipse cx="82" cy="92" rx="9" ry="6"/><ellipse cx="104" cy="92" rx="9" ry="6"/></g>
-<path d="M38 94h114v12a14 14 0 0 1-14 14H52a14 14 0 0 1-14-14z" stroke="#FF8A3D" stroke-width="3" fill="rgba(255,106,0,.12)"/><path d="M30 100h8M152 100h8" stroke="#FF8A3D" stroke-width="3"/>
-<g stroke="rgba(255,255,255,.55)" stroke-width="2.4"><path d="M10 74h16l-2 14a6 6 0 0 1-12 0z"/><path d="M18 94v28M11 122h14"/><path d="M164 74h16l-2 14a6 6 0 0 1-12 0z"/><path d="M172 94v28M165 122h14"/></g>
-<path d="M4 132h182" stroke="rgba(255,255,255,.3)" stroke-width="3"/></svg>
+<svg class="ha-cup" viewBox="0 0 200 150" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="64.1" r="11.6" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><path d="M8.8 104v-4a25.2 21.0 0 0 1 50.4 0v4" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><circle cx="166" cy="64.1" r="11.6" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><path d="M140.8 104v-4a25.2 21.0 0 0 1 50.4 0v4" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><circle cx="76" cy="73.6" r="8.8" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><path d="M56.8 104v-4a19.2 16.0 0 0 1 38.4 0v4" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><circle cx="124" cy="76.64" r="7.9" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><path d="M106.7 104v-4a17.3 14.4 0 0 1 34.6 0v4" fill="#1a1a1c" stroke="rgba(255,255,255,.7)" stroke-width="2.4"/><g class="ha-steam" stroke="rgba(255,255,255,.6)" stroke-width="2.2"><path d="M93 80c-5-6 5-10 0-18"/><path d="M100 78c-5-6 5-10 0-18"/><path d="M107 80c-5-6 5-10 0-18"/></g><path d="M80 100a20 13 0 0 1 40 0z" fill="rgba(255,106,0,.3)" stroke="#FF8A3D" stroke-width="2.6"/><path d="M100 86v-3" stroke="#FF8A3D" stroke-width="3"/><rect x="8" y="100" width="184" height="12" rx="4" fill="rgba(255,106,0,.18)" stroke="#FF8A3D" stroke-width="3"/><path d="M26 112v26M174 112v26" stroke="#FF8A3D" stroke-width="3"/></svg>
 <div class="ha-n"><div class="ha-7"><b>7</b><span>ΦΡΑΣΕΙΣ</span></div><div class="ha-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><!--/HA--></div>
 </section>
 <article class="ar-body">
