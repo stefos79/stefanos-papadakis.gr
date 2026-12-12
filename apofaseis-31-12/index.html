@@ -412,13 +412,56 @@ body,footer{font-family:Inter,system-ui,sans-serif}
 @media(max-width:860px){.d-hero-g{display:none}.d-toc{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.d-lk{white-space:normal}.d-toc{grid-template-columns:1fr}.ibs{gap:6px;height:180px}.ib-b em{font-size:10.5px;top:-20px}.ib span{font-size:11px}.d-n{flex-basis:52px;height:52px;font-size:26px;border-radius:15px}}
 </style>
-<section class="ar-hero"><div class="ar-in">
+<section class="ar-hero"><style id="ha-css">
+.ar-hg{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:center;position:relative}
+.ar-hg .ar-in{max-width:none;margin:0}
+.ha{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:30px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.45);backdrop-filter:blur(8px);color:#fff;font-family:Inter,system-ui,sans-serif}
+.ha-k{font:600 11.5px Inter,system-ui,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:#A8A8AE}
+.ha-big{font:900 54px/1 Commissioner,Inter,sans-serif;letter-spacing:-2px;margin-top:8px}.ha-big small{font:600 15px Inter,system-ui,sans-serif;color:#7DDB9B;letter-spacing:0;display:block;margin-top:8px}
+.ha svg{display:block}
+.ha-line{stroke-dasharray:900;stroke-dashoffset:900;animation:haDraw 2.4s .3s cubic-bezier(.4,0,.2,1) forwards}
+.ha-area{opacity:0;animation:haFade 1s 1.6s forwards}
+.ha-dot{opacity:0;animation:haFade .4s 2.5s forwards}.ha-pulse{transform-origin:center;transform-box:fill-box;opacity:0;animation:haPulse 2s 2.7s infinite}
+.ha-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.ha-pills div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:10px 11px;font-size:11.5px;color:#A8A8AE;opacity:0;animation:haUp .6s forwards}
+.ha-pills div:nth-child(1){animation-delay:1.2s}.ha-pills div:nth-child(2){animation-delay:1.4s}.ha-pills div:nth-child(3){animation-delay:1.6s}
+.ha-pills b{display:block;font:800 17px Inter,system-ui,sans-serif;color:#fff;margin-top:3px}.ha-pills b.up{color:#7DDB9B}.ha-pills b.dn{color:#FF7B6B}
+.ha-cal{display:flex;gap:18px;align-items:center}
+.ha-pg{flex:0 0 108px;border-radius:20px;overflow:hidden;background:#fff;color:#0B0B0C;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.4);transform:rotate(-4deg);animation:haSwing 4s ease-in-out infinite}
+.ha-pg span{display:block;background:linear-gradient(135deg,#FF8A3D,#E85D04);color:#fff;font:800 14px Inter,system-ui,sans-serif;letter-spacing:2px;padding:7px 0}
+.ha-pg b{display:block;font:900 54px/1.15 Commissioner,Inter,sans-serif;letter-spacing:-2px;padding:4px 0 8px}
+.ha-ring{position:relative;width:96px;height:96px}.ha-ring svg{transform:rotate(-90deg)}.ha-ring circle.v{stroke-dasharray:264;stroke-dashoffset:264;animation:haRing 1.6s .6s cubic-bezier(.4,0,.2,1) forwards}
+.ha-ring b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 24px Commissioner,Inter,sans-serif}.ha-ring b small{font:500 10.5px Inter,system-ui,sans-serif;color:#A8A8AE;letter-spacing:.5px}
+.ha-list{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+.ha-list div{display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:13px;padding:9px 12px;font-size:13.5px;color:#E0E0E4;opacity:0;animation:haUp .5s forwards}
+.ha-list i{flex:0 0 22px;height:22px;border-radius:7px;border:2px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center}.ha-list i svg{opacity:0}
+.ha-list div.d i{background:#FF6A00;border-color:#FF6A00;animation:haPop .35s forwards}.ha-list div.d i svg{animation:haFade .2s forwards}
+.ha-list div.o{color:#8A8A90}
+.ha-tb{position:relative;height:330px}
+.ha-cup{position:absolute;left:8px;bottom:0;width:150px}
+.ha-steam path{stroke-dasharray:60;stroke-dashoffset:60;animation:haSteam 3.2s ease-in-out infinite}.ha-steam path:nth-child(2){animation-delay:.6s}.ha-steam path:nth-child(3){animation-delay:1.2s}
+.ha-bb{position:absolute;right:0;max-width:250px;padding:12px 16px;border-radius:18px 18px 18px 6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:14px;color:#E8E8EC;opacity:0;animation:haBub 9s infinite}
+.ha-bb.r{border-radius:18px 18px 6px 18px;background:rgba(255,106,0,.18);border-color:rgba(255,106,0,.5)}
+.ha-bb:nth-of-type(1){top:0;animation-delay:.3s}.ha-bb:nth-of-type(2){top:62px;right:26px;animation-delay:1.3s}.ha-bb:nth-of-type(3){top:124px;animation-delay:2.3s}
+.ha-n{position:absolute;right:6px;bottom:6px;text-align:right}.ha-n b{display:block;font:900 92px/0.9 Commissioner,Inter,sans-serif;color:transparent;-webkit-text-stroke:2px #FF6A00;letter-spacing:-3px}.ha-n span{font:600 12px Inter,system-ui,sans-serif;letter-spacing:1.4px;color:#A8A8AE;text-transform:uppercase}
+@keyframes haDraw{to{stroke-dashoffset:0}}@keyframes haFade{to{opacity:1}}@keyframes haUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes haPulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@keyframes haRing{to{stroke-dashoffset:105.6}}@keyframes haPop{0%{transform:scale(.6)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes haSwing{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1deg) translateY(-4px)}}
+@keyframes haSteam{0%{stroke-dashoffset:60;opacity:0}30%{opacity:.8}100%{stroke-dashoffset:-60;opacity:0}}
+@keyframes haBub{0%{opacity:0;transform:translateY(10px) scale(.95)}6%,80%{opacity:1;transform:none}92%,100%{opacity:0;transform:translateY(-6px)}}
+@media(max-width:960px){.ar-hg{grid-template-columns:1fr;gap:36px}.ha{max-width:420px}}
+@media(max-width:480px){.ha{padding:20px;border-radius:24px}.ha-big{font-size:44px}.ha-tb{height:290px}.ha-cup{width:120px}.ha-n b{font-size:74px}}
+@media(prefers-reduced-motion:reduce){.ha *{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.ha-ring circle.v{stroke-dashoffset:105.6!important}}
+</style><div class="ar-hg"><div class="ar-in">
 <div class="cr-k">Οδηγός · Τέλος χρονιάς</div>
 <h1>5 αποφάσεις<br>πριν τις <span>31/12.</span></h1>
 <p>Και μία που μπορεί να περιμένει. Ένας πρακτικός οδηγός για να κλείσεις τη χρονιά με τάξη στα οικονομικά σου, και να μπεις στο 2027 με σχέδιο.</p>
 <div class="ar-meta"><span>Του <b>Στέφανου Παπαδάκη</b>, Financial Planner</span><span>Χρόνος ανάγνωσης: 5′</span></div>
-</div>
-<div class="d-hero-g" aria-hidden="true"><div><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></i>Απολογισμός</div><div><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></i>Χρήματα που «κάθονται»</div><div><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></i>Κάλυψη υγείας</div><div class="o"><i></i>Στόχος για το 2027</div><div class="o"><i></i>Αποθεματικό</div></div>
+</div><!--HA--><div class="ha" aria-hidden="true"><div class="ha-cal"><div class="ha-pg"><span>ΔΕΚ</span><b>31</b></div>
+<div><div class="ha-k">Πριν κλείσει η χρονιά</div><div style="display:flex;align-items:center;gap:14px;margin-top:10px">
+<div class="ha-ring"><svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="42" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="8"/><circle class="v" cx="48" cy="48" r="42" fill="none" stroke="#FF6A00" stroke-width="8" stroke-linecap="round"/></svg><b>3/5<small>ΒΗΜΑΤΑ</small></b></div>
+</div></div></div><div class="ha-list"><div class="d" style="animation-delay:0.50s"><i style="animation-delay:1.00s"><svg style="animation-delay:1.00s" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Απολογισμός</div><div class="d" style="animation-delay:0.68s"><i style="animation-delay:1.35s"><svg style="animation-delay:1.35s" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Χρήματα που «κάθονται»</div><div class="d" style="animation-delay:0.86s"><i style="animation-delay:1.70s"><svg style="animation-delay:1.70s" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Κάλυψη υγείας</div><div class="o" style="animation-delay:1.04s"><i style="animation-delay:2.05s"><svg style="animation-delay:2.05s" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Στόχος για το 2027</div><div class="o" style="animation-delay:1.22s"><i style="animation-delay:2.40s"><svg style="animation-delay:2.40s" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Αποθεματικό</div></div></div><!--/HA--></div>
 </section>
 <div class="d-prog"><i id="dprog"></i></div>
 <article class="ar-body">
