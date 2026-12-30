@@ -1,69 +1,69 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "https://www.nnhellas.gr/unit-linked-hmerhsio-deltio-timwn",
  "funds": [
   {
    "name": "NN Hellas Appreciation Multifund Strategy",
-   "nav": 15.4762,
-   "d1": 0.26,
-   "ytd": 10.17,
-   "aum": 37819483.36
+   "nav": 15.4908,
+   "d1": 0.09,
+   "ytd": 10.27,
+   "aum": 38201989.8
   },
   {
    "name": "NN Hellas Balanced Multifund Strategy",
-   "nav": 13.2991,
-   "d1": 0.09,
-   "ytd": 5.3,
-   "aum": 18085752.68
+   "nav": 13.2942,
+   "d1": -0.04,
+   "ytd": 5.26,
+   "aum": 18151416.09
   },
   {
    "name": "NN Hellas Conservative Multifund Strategy",
-   "nav": 11.8783,
-   "d1": 0.01,
-   "ytd": 2.44,
-   "aum": 5197580.27
+   "nav": 11.8626,
+   "d1": -0.13,
+   "ytd": 2.31,
+   "aum": 5216005.52
   },
   {
    "name": "NN Hellas Global Equities Multifund Strategy",
-   "nav": 16.0766,
-   "d1": 0.47,
-   "ytd": 10.42,
-   "aum": 37338499.56
+   "nav": 16.109,
+   "d1": 0.2,
+   "ytd": 10.64,
+   "aum": 37581271.29
   },
   {
    "name": "NN Hellas Global Equities Multifund Strategy – Passive",
-   "nav": 17.4656,
-   "d1": 0.02,
-   "ytd": 15.47,
-   "aum": 154262894.89
+   "nav": 17.4872,
+   "d1": 0.12,
+   "ytd": 15.61,
+   "aum": 155315553.2
   },
   {
    "name": "NN Hellas Greek Equities Multifund Strategy",
-   "nav": 25.9701,
-   "d1": 0.52,
-   "ytd": 21.23,
-   "aum": 168958462.47
+   "nav": 26.2108,
+   "d1": 0.93,
+   "ytd": 22.36,
+   "aum": 171383938.13
   },
   {
    "name": "NN Hellas Global Bonds Multifund Strategy",
-   "nav": 10.691,
-   "d1": 0.01,
-   "ytd": -1.2,
-   "aum": 2447591.75
+   "nav": 10.6732,
+   "d1": -0.17,
+   "ytd": -1.37,
+   "aum": 2445452.98
   },
   {
    "name": "NN Hellas Global Bonds Multifund Strategy – Passive",
-   "nav": 10.7154,
-   "d1": 0.05,
-   "ytd": 1.22,
-   "aum": 4943591.97
+   "nav": 10.7059,
+   "d1": -0.09,
+   "ytd": 1.13,
+   "aum": 4984087.89
   },
   {
    "name": "NN Hellas Money Market Multifund Strategy",
-   "nav": 11.1395,
+   "nav": 11.141,
    "d1": 0.01,
-   "ytd": 2.12,
-   "aum": 6660858.46
+   "ytd": 2.14,
+   "aum": 6715575.15
   }
  ]
 }
